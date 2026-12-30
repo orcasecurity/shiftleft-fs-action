@@ -154,7 +154,12 @@ annotate() {
   node dist/index.js
 }
 
+function print_deprecation_warning() {
+  echo "::warning title=shiftleft-fs-action is deprecated::This action is no longer updated. Use orcasecurity/shiftleft-sca-action for vulnerabilities and orcasecurity/shiftleft-secrets-action for secrets."
+}
+
 function main() {
+  print_deprecation_warning
   validate_flags
   set_env_vars
   set_global_flags

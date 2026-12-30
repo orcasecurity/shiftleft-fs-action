@@ -1,5 +1,5 @@
 # Last orca-cli version with the fs command. Do not bump.
-FROM ghcr.io/orcasecurity/orca-cli:1.154.0
+FROM ghcr.io/orcasecurity/orca-cli:1.157.0
 
 RUN apk --no-cache --update add bash nodejs npm sqlite sqlite-dev
 

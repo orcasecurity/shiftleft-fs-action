@@ -1,6 +1,6 @@
 # Orca Shift Left Security Action
 
-> [!WARNING] > **This action is deprecated and no longer updated.** It stays on orca-cli 1.154.0, the last version it supports. Existing workflows keep working, but please move to:
+> [!WARNING] > **This action is deprecated and no longer updated.** It stays on orca-cli 1.157.0, the last version it supports. Existing workflows keep working, but please move to:
 >
 > - [shiftleft-sca-action](https://github.com/orcasecurity/shiftleft-sca-action) for vulnerabilities
 > - [shiftleft-secrets-action](https://github.com/orcasecurity/shiftleft-secrets-action) for secrets

@@ -2,7 +2,7 @@
 
 > [!WARNING]
 >
-> **This action is deprecated and no longer updated.** It stays on orca-cli 1.157.0, the last version it supports. Existing workflows keep working, but please move to:
+> **This action is deprecated and no longer works.** It relies on the `fs` command, which was removed in orca-cli 1.158.0. Please move to:
 >
 > - [shiftleft-sca-action](https://github.com/orcasecurity/shiftleft-sca-action) for vulnerabilities
 > - [shiftleft-secrets-action](https://github.com/orcasecurity/shiftleft-secrets-action) for secrets
@@ -10,7 +10,7 @@
 > When you move:
 >
 > - Each action writes its own results file. `file_system.json` and `file_system.sarif` become `sca.*` and `secrets.*`, so update any step that reads or uploads them.
-> - `shiftleft-secrets-action` also scans the git history by default. Set `disable_git_scan: true` to scan only the files, as this action does.
+> - `shiftleft-secrets-action` also scans the git history by default. Set `disable_git_scan: true` to scan only the files, as this action did.
 > - `shiftleft-sca-action` also checks licenses and malicious packages by default. Set `security_checks: "vulns"` to check only vulnerabilities.
 
 [GitHub Action](https://github.com/features/actions)
